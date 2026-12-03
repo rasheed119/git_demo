@@ -9,7 +9,7 @@
    ===================================================================== */
 
 const SITE = {
-  name: "Meeran",                    // Photographer's name as it should appear
+  name: "Syed Mohammed Meeran",      // Photographer's name as it should appear
   instagram: "meeranss",
   heroImage: "images/hero.jpg",      // Large banner photo at the top
 };
