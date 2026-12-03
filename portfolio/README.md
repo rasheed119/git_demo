@@ -1,6 +1,6 @@
 # Wildlife Photography Portfolio
 
-A one-page portfolio for a wildlife photographer (Instagram: [@meeranss](https://www.instagram.com/meeranss)).
+A one-page portfolio for a wildlife photographer by Syed Mohamed Meeran, *Stories in Pixels* (Instagram: [@storiesinpixels_24](https://www.instagram.com/storiesinpixels_24)).
 
 ## What's inside
 - **Hero banner** with a slow-zoom photo and a link to Instagram

@@ -20,7 +20,6 @@ function media(photo, cls = "") {
 
 // --- Site name + hero ---
 document.querySelectorAll('[data-field="name"]').forEach((el) => (el.textContent = SITE.name));
-document.title = `${SITE.name} — Wildlife Photography`;
 $("#year").textContent = new Date().getFullYear();
 (() => {
   const img = new Image();
@@ -151,7 +150,7 @@ const statObserver = new IntersectionObserver((entries) => {
     statObserver.unobserve(el);
   });
 }, { threshold: 0.5 });
-document.querySelectorAll(".num").forEach((el) => statObserver.observe(el));
+document.querySelectorAll(".num[data-count]").forEach((el) => statObserver.observe(el));
 
 // --- Nav ---
 window.addEventListener("scroll", () => $("#nav").classList.toggle("solid", window.scrollY > 60));
