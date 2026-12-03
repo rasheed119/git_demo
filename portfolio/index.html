@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeran — Wildlife Photography</title>
+  <meta name="description" content="Wildlife photography portfolio — birds, big cats and wild places, with field notes and camera settings behind every frame." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" data-field="name">Meeran</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#gallery">Gallery</a>
+      <a href="#stories">Field Notes</a>
+      <a href="#about">About</a>
+      <a href="#gear">Gear</a>
+      <a href="#connect">Connect</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Wildlife Photographer</p>
+      <h1>Patience,<br /><em>framed.</em></h1>
+      <p class="hero-sub">Quiet hours in the wild, waiting for the moment an animal reveals who it is.</p>
+      <div class="hero-cta">
+        <a href="#gallery" class="btn btn-light">View the work</a>
+        <a href="https://www.instagram.com/meeranss" target="_blank" rel="noopener" class="btn btn-ghost">@meeranss on Instagram</a>
+      </div>
+    </div>
+    <a href="#stats" class="scroll-hint" aria-label="Scroll down">↓</a>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" id="stats">
+    <div class="stat"><span class="num" data-count="12">0</span><span class="label">Years in the field</span></div>
+    <div class="stat"><span class="num" data-count="250">0</span><span class="label">Species photographed</span></div>
+    <div class="stat"><span class="num" data-count="40">0</span><span class="label">Forests &amp; reserves</span></div>
+    <div class="stat"><span class="num" data-count="1">0</span><span class="label">Rule: never disturb the subject</span></div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section" id="gallery">
+    <div class="section-head">
+      <p class="eyebrow dark">Portfolio</p>
+      <h2>Selected frames</h2>
+      <p class="lead">Click any photograph to see the story and the exact settings behind it.</p>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- ============ QUOTE ============ -->
+  <section class="quote-band">
+    <blockquote>“The best wildlife photograph is the one where the animal never knew you were there.”</blockquote>
+  </section>
+
+  <!-- ============ STORIES ============ -->
+  <section class="section" id="stories">
+    <div class="section-head">
+      <p class="eyebrow dark">Field Notes</p>
+      <h2>Stories behind the shot</h2>
+    </div>
+    <div class="stories" id="storyList"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="about-photo">
+      <img src="images/portrait.jpg" alt="Portrait of the photographer" onerror="this.parentElement.classList.add('placeholder'); this.remove();" />
+      <span class="ph-label">Add images/portrait.jpg</span>
+    </div>
+    <div class="about-text">
+      <p class="eyebrow dark">About</p>
+      <h2>Behind the lens</h2>
+      <p>For over a decade, I have spent dawns in forest hides and evenings on riverbanks, learning the rhythms of the animals I photograph. My work focuses on behaviour, light and habitat — telling the story of a species, not just showing its face.</p>
+      <p>I believe ethical fieldcraft comes first: no baiting, no call playback near nests, and always keeping a respectful distance. A photograph is never worth an animal's stress.</p>
+      <ul class="ethics">
+        <li>🌿 Ethical field practice</li>
+        <li>📍 Locations of sensitive species never shared</li>
+        <li>🤝 Supporter of local guides and conservation groups</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ GEAR ============ -->
+  <section class="section gear-section" id="gear">
+    <div class="section-head">
+      <p class="eyebrow dark">For fellow photographers</p>
+      <h2>In the bag</h2>
+      <p class="lead">The kit I carry most often. Happy to answer questions — just send a message.</p>
+    </div>
+    <div class="gear" id="gearList"></div>
+  </section>
+
+  <!-- ============ CONNECT ============ -->
+  <section class="section connect" id="connect">
+    <div class="section-head">
+      <p class="eyebrow">Let's connect</p>
+      <h2>Prints, collaborations &amp; photo walks</h2>
+      <p class="lead light">Fellow photographers, nature lovers, publications and brands — I'd love to hear from you.</p>
+    </div>
+    <div class="connect-cards">
+      <div class="ccard"><h3>Fine-art prints</h3><p>Museum-quality prints of any image in the portfolio.</p></div>
+      <div class="ccard"><h3>Photo walks &amp; workshops</h3><p>Small-group outings on fieldcraft, light and ethics.</p></div>
+      <div class="ccard"><h3>Licensing &amp; features</h3><p>Images for magazines, books and conservation campaigns.</p></div>
+    </div>
+    <div class="connect-actions">
+      <a href="https://www.instagram.com/meeranss" target="_blank" rel="noopener" class="btn btn-light">Follow @meeranss</a>
+      <a href="https://ig.me/m/meeranss" target="_blank" rel="noopener" class="btn btn-ghost">Send a message</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> <span data-field="name">Meeran</span> · All photographs are copyrighted and may not be used without permission.</p>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+    <div class="lb-inner">
+      <div class="lb-media" id="lbMedia"></div>
+      <aside class="lb-info">
+        <p class="lb-cat" id="lbCat"></p>
+        <h3 id="lbTitle"></h3>
+        <p class="lb-place" id="lbPlace"></p>
+        <p class="lb-story" id="lbStory"></p>
+        <dl class="exif" id="lbExif"></dl>
+      </aside>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
